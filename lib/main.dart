@@ -28,7 +28,7 @@ class _MyAppState extends State<MyApp> {
       debugShowCheckedModeBanner: false,
       theme: ThemeData.light(useMaterial3: true),
       darkTheme: ThemeData.dark(useMaterial3: true),
-      themeMode: _themeMode, // toggle between dark and light themes
+      themeMode: _themeMode,
       home: WeatherScreen(toggleTheme: _toggleTheme, isDarkMode: _themeMode == ThemeMode.dark),
     );
   }
